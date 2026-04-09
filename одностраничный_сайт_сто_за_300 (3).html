@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Само ТО</title>
+<style>
+:root{--bg:#0f0f10;--dark:#1a1a1d;--gray:#2a2a2e;--light:#bdbdbd;--red:#e50914;--red2:#b20710;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Tahoma,sans-serif;background:var(--bg);color:var(--white)}
+
+header{background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.9)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80') center/cover;height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;position:relative}
+
+.logo{position:absolute;top:20px;left:20px;display:flex;align-items:center;gap:10px;background:#000;padding:10px 16px;border-radius:10px;border:1px solid var(--gray)}
+.logo-icon{width:30px;height:30px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;font-weight:bold}
+.logo-text{font-size:18px;font-weight:bold;color:var(--white)}
+
+header h1{font-size:64px;margin:0;color:var(--red)}
+header p{font-size:22px;color:var(--light)}
+
+section{padding:60px 20px;max-width:1100px;margin:auto}
+
+h2{text-align:center;color:var(--red);margin-bottom:30px}
+
+.about{text-align:center;color:var(--light);line-height:1.7;font-size:18px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:30px}
+.card{background:var(--dark);padding:20px;border-radius:12px;border:1px solid var(--gray);transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:var(--red)}
+
+.prices{background:var(--dark);padding:20px;border-radius:12px;border:1px solid var(--gray)}
+.price-item{display:flex;justify-content:space-between;border-bottom:1px solid var(--gray);padding:10px 0}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+.gallery img{width:100%;height:200px;object-fit:cover;border-radius:12px;transition:.3s}
+.gallery img:hover{transform:scale(1.05)}
+
+form{max-width:600px;margin:30px auto;display:flex;flex-direction:column;gap:15px}
+input,select,textarea{padding:12px;border-radius:8px;border:none;background:#222;color:#fff}
+button{background:var(--red);color:#fff;border:none;padding:15px;border-radius:10px;font-size:18px;cursor:pointer;transition:.3s}
+button:hover{background:var(--red2)}
+
+.contact{background:var(--dark);padding:20px;border-radius:12px;border:1px solid var(--gray);text-align:center;color:var(--light)}
+
+footer{text-align:center;padding:20px;background:#000;color:#777}
+</style>
+</head>
+<body>
+
+<div class="logo">
+<div class="logo-icon">⚙</div>
+<div class="logo-text">Само ТО</div>
+</div>
+
+<header>
+<div>
+<h1>Само ТО</h1>
+<p>Сам ремонтируешь — меньше платишь</p>
+</div>
+</header>
+
+<section>
+<h2>О сервисе</h2>
+<p class="about">«Само ТО» — это современный автосервис нового формата. Ты получаешь полностью оборудованное рабочее место с подъёмником, инструментами и комфортными условиями. Без мастеров, без переплат — только ты и твоя машина.</p>
+</section>
+
+<section>
+<h2>Наши клиенты</h2>
+<div class="cards">
+<div class="card"><h3>Автолюбители</h3><p>Любишь работать с машиной сам? Это место для тебя.</p></div>
+<div class="card"><h3>Новички</h3><p>Хочешь научиться ремонту — у нас всё готово.</p></div>
+<div class="card"><h3>Профессионалы</h3><p>Нужен гараж с оборудованием? Без аренды сервиса.</p></div>
+<div class="card"><h3>Экономные</h3><p>Экономь до 70% на обслуживании авто.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Прайс-лист</h2>
+<div class="prices">
+<div class="price-item"><span>Замена масла в двигателе</span><span>700р</span></div>
+<div class="price-item"><span>Замена масла в КПП</span><span>500р</span></div>
+<div class="price-item"><span>Замена масла в редукторе</span><span>500р</span></div>
+<div class="price-item"><span>Замена масла в раздатке</span><span>500р</span></div>
+<div class="price-item"><span>Замена фильтров</span><span>200р</span></div>
+<div class="price-item"><span>Тормозная система</span><span>от 700р</span></div>
+<div class="price-item"><span>Подвеска</span><span>от 1000р</span></div>
+<div class="price-item"><span>Диагностика ЭБУ</span><span>от 500р</span></div>
+</div>
+</section>
+
+<section>
+<h2>Галерея</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1515923162038-3b6d8b2a6c2b?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1519648023493-d82b5f8d7b8a?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=80">
+</div>
+</section>
+
+<section>
+<h2>Запись</h2>
+<form id="form">
+<input type="text" id="name" placeholder="Ваше имя" required>
+<input type="tel" id="phone" placeholder="Телефон" required>
+<input type="text" id="car" placeholder="Марка и модель авто" required>
+<input type="date" id="date" required>
+<input type="time" id="time" required>
+<select id="service" required>
+<option value="">Выберите услугу</option>
+<option>Замена масла</option>
+<option>Подвеска</option>
+<option>Диагностика</option>
+<option>Тормоза</option>
+</select>
+<textarea id="comment" placeholder="Комментарий"></textarea>
+<button type="submit">Отправить заявку</button>
+</form>
+</section>
+
+<section>
+<h2>Контакты</h2>
+<div class="contact">
+<p>📍 Новгородская область, город Боровичи, улица Парковая дом 1</p>
+<p>📞 +7 (921) 693-74-02</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Само ТО</p>
+</footer>
+
+<script>
+const TOKEN = "7973180130:AAG4P0o5ZXh39AMCOGmLt4WjbMpR-EtrP9g";
+const CHAT_ID = "6725677824";
+
+const form = document.getElementById('form');
+form.addEventListener('submit', function(e){
+    e.preventDefault();
+
+    const name = document.getElementById('name').value;
+    const phone = document.getElementById('phone').value;
+    const car = document.getElementById('car').value;
+    const date = document.getElementById('date').value;
+    const time = document.getElementById('time').value;
+    const service = document.getElementById('service').value;
+    const comment = document.getElementById('comment').value;
+
+    const text = `🚗 Новая заявка!%0A👤 Имя: ${name}%0A📞 Телефон: ${phone}%0A🚘 Авто: ${car}%0A📅 Дата: ${date}%0A⏰ Время: ${time}%0A🔧 Услуга: ${service}%0A💬 Комментарий: ${comment}`;
+
+    fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage?chat_id=${CHAT_ID}&text=${text}`)
+    .then(() => {
+        alert('Заявка отправлена!');
+        form.reset();
+    })
+    .catch(() => {
+        alert('Ошибка отправки');
+    });
+});
+</script>
+
+</body>
+</html>
